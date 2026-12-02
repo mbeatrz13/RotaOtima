@@ -7,7 +7,7 @@ Trabalho da Unidade 3 (**Programação Orientada a Objetos**) — UERN.
 
 ## 🎥 Vídeo de Demonstração
 
-> 🔗 **Link do vídeo no YouTube:** `INSIRA_AQUI_O_LINK_DO_VIDEO_NO_YOUTUBE`
+> 🔗 **Link do vídeo no YouTube:** `https://www.youtube.com/watch?v=5-XcoWem4Hs`
 
 ---
 
