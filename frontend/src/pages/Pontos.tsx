@@ -9,7 +9,7 @@ interface PontosProps {
   onEditarPonto: (id: number, ponto: Omit<Ponto, 'id'>) => Promise<void>
   onExcluirPonto: (id: number) => Promise<void>
 }
-
+  
 export const Pontos: React.FC<PontosProps> = ({
   pontos,
   carregando,

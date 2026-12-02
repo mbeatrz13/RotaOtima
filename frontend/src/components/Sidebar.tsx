@@ -81,7 +81,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab }) => 
 
       <div className="p-4 border-t border-slate-100">
         <div className="bg-slate-50 p-3 rounded-xl text-xs text-slate-500 flex items-center justify-between">
-          <span>POO + Banco de Dados</span>
+          <span>RotaOtima</span>
           <span className="font-semibold text-blue-600">v1.0</span>
         </div>
       </div>
